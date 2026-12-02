@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EVARUGS — инновационные коврики для автомобиля</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Roboto', 'system-ui', 'sans-serif'] },
+          colors: { brand: { pink: '#b90160', rose: '#d4145a', blue: '#2e3192', sky: '#3d5bf5' } },
+          boxShadow: {
+            card: '0 0 40px rgba(184,0,95,.2)',
+            review: '0 0 30px rgba(0,0,0,.25)'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hex { clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+    .grad-text { background-image: linear-gradient(to bottom, #b90160, #3d5bf5); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body class="font-sans bg-white text-black antialiased">
+
+  <!-- ВЕРХНЯЯ ПОЛОСА -->
+  <div class="bg-gradient-to-r from-brand-pink to-brand-blue text-white text-xs lg:text-[15px] font-medium">
+    <div class="mx-auto max-w-[1200px] px-4 py-3 flex flex-col items-center gap-2 md:flex-row md:justify-between md:gap-4">
+      <div class="flex items-center gap-2 lg:gap-3">
+        <svg class="w-4 h-4 lg:w-5 lg:h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+        <div class="flex flex-col sm:flex-row sm:gap-4 items-center">
+          <a href="tel:+375292292929">+375 29 292-29-29 (VEL)</a>
+          <a href="tel:+375333333333">+375 33 333-33-33 (МТС)</a>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <svg class="w-3 h-4 lg:w-4 lg:h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <span>ваш город</span>
+      </div>
+      <a href="#" class="flex items-center gap-3 hover:opacity-80">
+        <svg class="w-6 h-6 lg:w-7 lg:h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        <span class="leading-tight">посетите нашу<br class="hidden md:block"> страницу</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ШАПКА -->
+  <header class="mx-auto max-w-[1200px] px-4 md:px-6 py-6 lg:py-8 flex items-center justify-center md:justify-start lg:justify-between">
+    <a href="#" class="flex items-center gap-3 lg:gap-4" aria-label="EVARUGS">
+      <img src="https://www.figma.com/api/mcp/asset/a51d16fb-7253-4ff2-bd72-aac562c405e7/e3bc6.svg" alt="" class="h-9 md:h-12 lg:h-[60px] w-auto">
+      <span class="font-black italic text-2xl md:text-4xl tracking-tight">EVARUGS</span>
+    </a>
+    <nav class="hidden lg:flex gap-10 text-lg font-light text-[#737373]">
+      <a href="#reviews" class="hover:text-black">отзывы</a>
+      <a href="#about" class="hover:text-black">что это?</a>
+      <a href="#contacts" class="hover:text-black">контакты</a>
+    </nav>
+  </header>
+
+  <!-- ГЕРОЙ -->
+  <section class="mx-auto max-w-[1200px] px-4 md:px-6 pt-4 pb-14 lg:pb-20 grid md:grid-cols-2 items-center gap-8">
+    <div class="text-center md:text-left md:pl-4 lg:pl-8">
+      <h1 class="font-black leading-tight text-[28px] sm:text-4xl lg:text-[50px] lg:leading-[1.2]">
+        Инновационные коврики <span class="block">для автомобиля</span>
+      </h1>
+      <a href="#order" class="mt-8 inline-flex items-center justify-center rounded-[7px] bg-gradient-to-r from-brand-pink to-brand-blue px-10 py-3 lg:px-14 lg:py-4 text-sm lg:text-xl font-black text-white hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">
+        ЗАКАЗАТЬ
+      </a>
+    </div>
+    <div class="hidden md:flex justify-center">
+      <img src="https://www.figma.com/api/mcp/asset/a51d16fb-7253-4ff2-bd72-aac562c405e7/5d688.png" alt="Автомобильные EVA коврики" class="w-full max-w-[368px] lg:max-w-[533px] object-contain">
+    </div>
+  </section>
+
+  <!-- ЧТО ТАКОЕ EVA -->
+  <section id="about" class="mx-auto max-w-[1154px] px-4 md:px-6 pb-16 lg:pb-24">
+    <h2 class="text-center font-normal text-3xl md:text-[40px] lg:text-[50px] leading-tight mb-10 lg:mb-14">
+      Что такое <span class="grad-text">EVA</span> коврики?
+    </h2>
+    <div class="grid gap-8 lg:grid-cols-3 lg:gap-[61px] max-w-[594px] mx-auto lg:max-w-none">
+      <article class="bg-white rounded-[9px] shadow-card overflow-hidden flex flex-col">
+        <img src="https://www.figma.com/api/mcp/asset/a51d16fb-7253-4ff2-bd72-aac562c405e7/13586.png" alt="Материал EVA с ромбовидными ячейками" class="h-44 md:h-52 lg:h-[207px] w-full object-cover">
+        <div class="p-5 md:px-8 lg:px-[22px] lg:pt-5 lg:pb-8">
+          <h3 class="font-bold text-3xl lg:text-4xl">МАТЕРИАЛ</h3>
+          <p class="mt-3 font-light text-sm text-[#767676]">Коврики EVA всесезонные и отличаются уникальной поверхностью материала с ячейками ромбовидной формы. Из-за чего вода не проливается при изъятии ковра и не плещется при езде. Коврики воду не пропускают.</p>
+        </div>
+      </article>
+      <article class="bg-white rounded-[9px] shadow-card overflow-hidden flex flex-col">
+        <img src="https://www.figma.com/api/mcp/asset/a51d16fb-7253-4ff2-bd72-aac562c405e7/7b8cb.png" alt="Липучки и алюминиевый подпятник" class="h-44 md:h-52 lg:h-[207px] w-full object-cover">
+        <div class="p-5 md:px-8 lg:px-[22px] lg:pt-5 lg:pb-8">
+          <h3 class="font-bold text-3xl lg:text-4xl">ОТЛИЧИЯ</h3>
+          <p class="mt-3 font-light text-sm text-[#767676]">Резиновые коврики загибаются и лезут на педали. EVA коврики такого не допустят! Специальные липучки держат его в одном положении. При желании, для водителя устанавливается подпятник из рельефного алюминия.</p>
+        </div>
+      </article>
+      <article class="bg-white rounded-[9px] shadow-card overflow-hidden flex flex-col">
+        <img src="https://www.figma.com/api/mcp/asset/a51d16fb-7253-4ff2-bd72-aac562c405e7/4912d.png" alt="Цвета EVA ковриков" class="h-44 md:h-52 lg:h-[207px] w-full object-cover">
+        <div class="p-5 md:px-8 lg:px-[22px] lg:pt-5 lg:pb-8">
+          <h3 class="font-bold text-3xl lg:text-4xl">РАСЦВЕТКА</h3>
+          <p class="mt-3 font-light text-sm text-[#767676]">Автомобильные коврики EVA можно заказать и в индивидуальных размерах и в разных цветах, которые комбинируется на выбор покупателя с такими же цветами окантовочной полипропиленовой ременной ленты.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section id="reviews" class="bg-gradient-to-br from-[#d4145a]/25 to-[#2e3192]/25 py-12 lg:py-10">
+    <div class="mx-auto max-w-[1440px] px-4 md:px-6 grid gap-20 lg:grid-cols-3 lg:gap-8 lg:px-0 pt-14 lg:pt-10 pb-6 max-w-[536px] lg:max-w-[1440px] lg:[&>*]:max-w-[436px] lg:[&>*]:mx-auto">
+      <figure class="relative bg-white rounded-[9px] shadow-review px-6 pt-20 pb-8 text-center">
+        <div class="absolute -top-14 left-1/2 -translate-x-1/2 w-[93px] h-[106px] hex bg-gradient-to-b from-brand-pink to-brand-blue p-[3px]">
+          <img src="https://www.figma.com/api/mcp/asset/0a70a150-fed1-4d28-9dc4-d61e56a78ff2/92a45.png" alt="Покупатель" class="hex w-full h-full object-cover">
+        </div>
+        <blockquote class="font-light text-lg">Коврики супер!!! Качество на высшем уровне!!! Удачи и побольше заказов вам!!! Большое спасибо!</blockquote>
+      </figure>
+      <figure class="relative bg-white rounded-[9px] shadow-review px-6 pt-20 pb-8 text-center">
+        <div class="absolute -top-14 left-1/2 -translate-x-1/2 w-[93px] h-[106px] hex bg-gradient-to-b from-brand-pink to-brand-blue p-[3px]">
+          <img src="https://www.figma.com/api/mcp/asset/0a70a150-fed1-4d28-9dc4-d61e56a78ff2/d95d2.png" alt="Покупательница" class="hex w-full h-full object-cover">
+        </div>
+        <blockquote class="font-light text-lg">Покупала у ребят коврики для Хундай солярис в подарок молодому человеку. Все очень понравилось. Буду советовать только вас.</blockquote>
+      </figure>
+      <figure class="relative bg-white rounded-[9px] shadow-review px-6 pt-20 pb-8 text-center">
+        <div class="absolute -top-14 left-1/2 -translate-x-1/2 w-[93px] h-[106px] hex bg-gradient-to-b from-brand-pink to-brand-blue p-[3px]">
+          <img src="https://www.figma.com/api/mcp/asset/0a70a150-fed1-4d28-9dc4-d61e56a78ff2/13c0b.png" alt="Покупатель" class="hex w-full h-full object-cover">
+        </div>
+        <blockquote class="font-light text-lg">Спасибо, все приехало, поставил. Результатом доволен, в машине супер! Заказывал на Ниссан.</blockquote>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ФОРМА ЗАЯВКИ -->
+  <section id="order" class="bg-gradient-to-br from-[#d4145a]/15 to-[#2e3192]/15 px-4 py-14 lg:py-20">
+    <div class="mx-auto max-w-[635px] lg:max-w-[1000px] bg-white rounded-[9px] shadow-review px-5 py-8 md:px-12 lg:px-20 lg:py-10">
+      <h2 class="text-center font-bold text-xl lg:text-2xl mb-6 lg:mb-8">ФОРМА ЗАЯВКИ</h2>
+      <form id="orderForm" class="grid gap-4 md:grid-cols-2 max-w-[760px] mx-auto">
+        <label class="sr-only" for="name">Ваше имя</label>
+        <input id="name" name="name" type="text" required placeholder="Ваше имя" class="w-full rounded-lg bg-gray-100 px-4 py-3 text-sm lg:text-base placeholder:text-[#767676] focus:outline-none focus:ring-2 focus:ring-brand-blue">
+        <label class="sr-only" for="email">Ваш e-mail</label>
+        <input id="email" name="email" type="email" required placeholder="Ваш e-mail" class="w-full rounded-lg bg-gray-100 px-4 py-3 text-sm lg:text-base placeholder:text-[#767676] focus:outline-none focus:ring-2 focus:ring-brand-blue">
+        <label class="sr-only" for="msg">Ваше сообщение</label>
+        <textarea id="msg" name="message" rows="4" required placeholder="Ваше сообщение (марка автомобиля, цвет ковриков, номер телефона)" class="md:col-span-2 w-full rounded-lg bg-gray-100 px-4 py-3 text-sm lg:text-base placeholder:text-[#767676] focus:outline-none focus:ring-2 focus:ring-brand-blue"></textarea>
+        <button type="submit" class="md:col-span-2 justify-self-center rounded-[7px] bg-gradient-to-r from-brand-pink to-brand-blue px-12 py-3 text-sm lg:text-base font-black text-white hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue">отправить</button>
+        <p id="formOk" class="md:col-span-2 text-center text-sm text-brand-blue hidden" role="status">Спасибо! Мы свяжемся с вами в ближайшее время.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer id="contacts" class="bg-white">
+    <div class="mx-auto max-w-[1000px] px-6 py-12 lg:py-10 grid gap-8 text-center md:text-left md:grid-cols-3">
+      <div>
+        <h3 class="font-bold text-sm">МЫ В СОЦИАЛЬНЫХ СЕТЯХ</h3>
+        <a href="#" class="mt-3 inline-block" aria-label="Instagram">
+          <img src="https://www.figma.com/api/mcp/asset/a51d16fb-7253-4ff2-bd72-aac562c405e7/9ea7c.png" alt="Instagram" class="w-[33px] h-[33px]">
+        </a>
+      </div>
+      <div>
+        <h3 class="font-bold text-sm">КОНТАКТНЫЕ ТЕЛЕФОНЫ</h3>
+        <div class="mt-3 font-light text-sm space-y-2">
+          <p>+375 29 292-29-29 (VEL)</p>
+          <p>+375 33 333-33-33 (МТС)</p>
+        </div>
+      </div>
+      <div>
+        <h3 class="font-bold text-sm">О НАС</h3>
+        <p class="mt-3 font-light text-sm leading-4">Индивидуальное изготовление EVA ковриков для вашего автомобиля ваш город</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('orderForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formOk').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
